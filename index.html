@@ -23,7 +23,7 @@
 </head>
 <body>
     <header>
-           <div class="bg-[#F8F8F8]/50 fixed top-0 w-full shadow-md z-[1000] backdrop-blur-lg">
+           <div id="navbar" class="bg-[#F8F8F8]/50 fixed top-0 w-full shadow-md z-[1000] backdrop-blur-lg">
             <nav class="flex justify-between w-11/12 mx-auto p-5 ">
                 <div class="nav-title flex items-center gap-2">
                     <h1 class="text-lg poppins">English</h1>
@@ -31,29 +31,29 @@
                     <h1 class="text-lg hind-siliguri">জানালা</h1>
                 </div>
                 <div>
-                    <button class="btn nav_btn border-[#422AD5] text-[#422AD5]"><i class="fa-solid fa-circle-question"></i><p>FAQ</p></button>
-                    <button class="btn nav_btn border-[#422AD5] text-[#422AD5]"><i class="fa-solid fa-book-open"></i><p>Learn</p></button>
-                    <button class="btn nav_btn border-[#422AD5] text-[#422AD5]"><i class="fa-solid fa-arrow-right-from-bracket"></i><p>Logout</p></button>
+                    <button id="faqBtn" class="btn nav_btn border-[#422AD5] text-[#422AD5]"><i class="fa-solid fa-circle-question"></i><p>FAQ</p></button>
+                    <button id="learnBtn" class="btn nav_btn border-[#422AD5] text-[#422AD5]"><i class="fa-solid fa-book-open"></i><p>Learn</p></button>
+                    <button id="logoutBtn" class="btn nav_btn border-[#422AD5] text-[#422AD5]"><i class="fa-solid fa-arrow-right-from-bracket"></i><p>Logout</p></button>
                 </div>
                </nav>
            </div>
-           <section class="mt-10 banner flex justify-between items-center w-11/12 mx-auto p-5">
+           <section id="banner" class="mt-10 flex justify-between items-center w-11/12 mx-auto p-5">
                 <div class="bannerDesc w-2/5 space-y-6">
                     <h1 class="text-3xl font-bold poppins"><span class="text-[#00BCFF]">English</span> is Easy!!!</h1>
                     <p class="hind-siliguri text-lg">
                         আজ থেকেই আপনার ভাষা শেখার যাত্রা শুরু করুন। আপনি যদি নতুন হন অথবা আপনার দক্ষতা বাড়াতে চান, আমাদের Interactive Lessons আপনাকে নিয়ে যাবে অন্য একটি Level এ
                     </p>
                     <input class="border-gray-400 p-2 rounded-md" type="text" placeholder="Enter Your Name"> <br>
-                    <input class="border-gray-400 p-2 rounded-md" type="password" placeholder="Enter Ypur PIN"> <br>
-                    <button class="btn banner_btn w-[110px] bg-[#422AD5] text-white rounded-md">Get Start</button>
+                    <input id="password" class="border-gray-400 p-2 rounded-md" type="password" placeholder="Enter Ypur PIN"> <br>
+                    <button id="loginBtn" class="btn banner_btn w-[110px] bg-[#422AD5] text-white rounded-md">Get Start</button>
                 </div>
                 <div class="bannerImg">
                     <img class="w-[600px] h-[600px]" src="./assets/hero-student.png" alt="">
                 </div>
            </section>
     </header>
-    <main class="mt-20">
-        <section id="learningSec" class="w-11/12 mx-auto p-5 poppins flex flex-col items-center gap-6">
+    <main id="main" class="mt-20">
+        <section id="learningSec" class="w-11/12 mx-auto p-5 poppins flex flex-col items-center gap-6 mt-[150px]">
               <h1 class="text-3xl font-bold poppins"><span class="text-[#00BCFF]">Let's</span> Learn Vocabularies</h1>
               <div class="lesson_btn space-x-3">
                 <button class="btn border-[#422AD5] text-[#422AD5]"><i class="fa-solid fa-book-open"></i>Lesson-1</button>
