@@ -28,3 +28,28 @@ document.getElementById("learnBtn").addEventListener("click",function(){
         behavior:"smooth"
     })
 })
+
+function loadLevels(){
+    fetch("https://openapi.programming-hero.com/api/levels/all")
+    .then((res) => res.json())
+    .then((data) => displayLevels(data.data))
+}
+function displayLevels(levels){
+    //  get the container 
+    const btnContainer = document.getElementById("btnContainer");
+
+    // loop
+    for(level of levels){
+
+           const buttonDiv = document.createElement("div");
+           buttonDiv.innerHTML = `
+            <button class="btn border-[#422AD5] text-[#422AD5] hover:bg-[#422AD5] hover:text-white"><i class="fa-solid fa-book-open"></i>Lesson-${level.level_no}</button>`
+
+            btnContainer.append(buttonDiv);
+    }
+}
+
+
+
+loadLevels();
+displayLevels();
