@@ -4,8 +4,127 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>English-janala itsMoumita</title>
+
+   <!-- daisyui cdn -->
+   <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- font awesome cdn -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+   <!-- google font cdn -->
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+
+   <link rel="stylesheet" href="./styles/style.css">
+
 </head>
 <body>
-    
+    <header>
+           <div class="bg-[#F8F8F8]">
+            <nav class="flex justify-between w-11/12 mx-auto p-5 bg-[#F8F8F8]">
+                <div class="nav-title flex items-center gap-2">
+                    <h1 class="text-lg poppins">English</h1>
+                    <img src="./assets/logo.png" alt="">
+                    <h1 class="text-lg hind-siliguri">জানালা</h1>
+                </div>
+                <div class="nav-btn">
+                    <button class="btn border-[#422AD5] text-[#422AD5]"><i class="fa-solid fa-circle-question"></i><p>FAQ</p></button>
+                    <button class="btn border-[#422AD5] text-[#422AD5]"><i class="fa-solid fa-book-open"></i><p>Learn</p></button>
+                    <button class="btn border-[#422AD5] text-[#422AD5]"><i class="fa-solid fa-arrow-right-from-bracket"></i><p>Logout</p></button>
+                </div>
+               </nav>
+           </div>
+           <section class="banner flex justify-between items-center w-11/12 mx-auto p-5">
+                <div class="bannerDesc w-2/5 space-y-6">
+                    <h1 class="text-3xl font-bold poppins"><span class="text-[#00BCFF]">English</span> is Easy!!!</h1>
+                    <p class="hind-siliguri text-lg">
+                        আজ থেকেই আপনার ভাষা শেখার যাত্রা শুরু করুন। আপনি যদি নতুন হন অথবা আপনার দক্ষতা বাড়াতে চান, আমাদের Interactive Lessons আপনাকে নিয়ে যাবে অন্য একটি Level এ
+                    </p>
+                    <input class="border-gray-400 p-2 rounded-md" type="text" placeholder="Enter Your Name"> <br>
+                    <input class="border-gray-400 p-2 rounded-md" type="password" placeholder="Enter Ypur PIN"> <br>
+                    <button class="btn w-[110px] bg-[#422AD5] text-white rounded-md">Get Start</button>
+                </div>
+                <div class="bannerImg">
+                    <img class="w-[600px] h-[600px]" src="./assets/hero-student.png" alt="">
+                </div>
+           </section>
+    </header>
+    <main>
+        <section id="learningSec" class="w-11/12 mx-auto p-5 poppins flex flex-col items-center gap-6">
+              <h1 class="text-3xl font-bold poppins"><span class="text-[#00BCFF]">Let's</span> Learn Vocabularies</h1>
+              <div class="lesson_btn space-x-3">
+                <button class="btn border-[#422AD5] text-[#422AD5]"><i class="fa-solid fa-book-open"></i>Lesson-1</button>
+                <button class="btn border-[#422AD5] text-[#422AD5]"><i class="fa-solid fa-book-open"></i>Lesson-2</button>
+                <button class="btn border-[#422AD5] text-[#422AD5]"><i class="fa-solid fa-book-open"></i>Lesson-3</button>
+                <button class="btn border-[#422AD5] text-[#422AD5]"><i class="fa-solid fa-book-open"></i>Lesson-4</button>
+                <button class="btn border-[#422AD5] text-[#422AD5]"><i class="fa-solid fa-book-open"></i>Lesson-5</button>
+                <button class="btn border-[#422AD5] text-[#422AD5]"><i class="fa-solid fa-book-open"></i>Lesson-6</button>
+                <button class="btn border-[#422AD5] text-[#422AD5]"><i class="fa-solid fa-book-open"></i>Lesson-7</button>
+              </div>
+              <div class="flex flex-col gap-3 items-center bg-[#F8F8F8] w-full rounded-lg p-8">
+                <p class="hind-siliguri text-lg text-[#79716B]">আপনি এখনো কোন Lesson Select করেন নি</p>
+                <h2 class="text-3xl">একটি Lesson Select করুন।</h2>
+              </div>
+        </section>
+
+        <section id="faqSec" class="w-11/12 mx-auto p-5 poppins flex flex-col items-center gap-12 mt-[150px] mb-[150px]">
+              <h1 class="text-3xl font-bold poppins"><span class="text-[#00BCFF]">Frequently</span> Asked Questions</h1>
+              <div class="space-y-4 poppins">
+                <div class="collapse collapse-plus bg-[#F8F8F8] border border-base-300 rounded-lg">
+                    <input type="radio" name="my-accordion-3" checked="checked" />
+                    <div class="collapse-title text-[#18181B]">What are the difference between var, let, and const?</div>
+                    <div class="collapse-content text-sm text-[#62748E]">In JavaScript, var is function-scoped, let is block-scoped and reassignable, while const is block-scoped and immutable after assignment.</div>
+                  </div>
+                  <div class="collapse collapse-plus bg-[#F8F8F8] border border-base-300 rounded-lg">
+                    <input type="radio" name="my-accordion-3" />
+                    <div class="collapse-title text-[#18181B]">What are the difference between map(), forEach(), and filter()</div>
+                    <div class="collapse-content text-sm text-[#62748E]">map() transforms elements into a new array, forEach() iterates without returning, and filter() selects elements based on a condition.</div>
+                  </div>
+                  <div class="collapse collapse-plus bg-[#F8F8F8] border border-base-300 rounded-lg">
+                    <input type="radio" name="my-accordion-3" />
+                    <div class="collapse-title text-[#18181B]">explain arrow functions and how they are different from regular functions?</div>
+                    <div class="collapse-content text-sm text-[#62748E]">Arrow functions are shorter, don’t have their own this, and can’t create objects like regular functions that use the function keyword.</div>
+                  </div>
+                  <div class="collapse collapse-plus bg-[#F8F8F8] border border-base-300 rounded-lg">
+                    <input type="radio" name="my-accordion-3" />
+                    <div class="collapse-title text-[#18181B]"> how JavaScript Promises work?</div>
+                    <div class="collapse-content text-sm text-[#62748E]">JavaScript Promises handle asynchronous tasks. They have three states: pending, resolved, or rejected, using .then(), .catch(), and .finally() for execution.
+                    </div>
+                  </div>
+                  <div class="collapse collapse-plus bg-[#F8F8F8] border border-base-300 rounded-lg">
+                    <input type="radio" name="my-accordion-3" />
+                    <div class="collapse-title text-[#18181B]">how closures work in JavaScript?</div>
+                    <div class="collapse-content text-sm text-[#62748E]">Closures in JavaScript happen when a function remembers and accesses variables from its outer scope, even after the outer function finishes.</div>
+                  </div>
+                  
+              </div>
+        </section>
+
+    </main>
+    <footer class="w-11/12 mx-auto p-5 poppins flex justify-between">
+         <div class="footerDes flex flex-col gap-2">
+            <div class="flex items-center gap-2">
+                <p class="text-lg poppins ">English</p>
+                <img src="./assets/logo.png" alt="">
+                <p class="text-lg hind-siliguri">জানালা</p>
+            </div>
+            <p class="hind-siliguri">ইংরেজি শিখুন সহজে</p>
+            <p>Providing ED-Tech Applications since 2025</p>
+         </div>
+         <div>
+             <p class="text-[#18181B]">Follow us</p>
+             <div class="flex gap-2 mt-4">
+                <img src="./assets/fb-thumb.png" alt="">
+                <img src="./assets/instagram-thumb.png" alt="">
+                <img src="./assets/github-thumb.png" alt="">
+                <img src="./assets/youtube-thumb.png" alt="">
+             </div>
+         </div>
+    </footer>
+
+    <script src="./script/index.js"></script>
 </body>
 </html>
