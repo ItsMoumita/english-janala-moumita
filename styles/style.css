@@ -7,9 +7,16 @@
    font-family: "Poppins", sans-serif;
    font-style: normal;
 }
-/* .navbar{
-    backdrop-filter: blur(40px);
-    background: rgb(248, 248, 248);
 
-} */
 
+
+
+.nav_btn:hover{
+    color: white;
+    background-color: #422AD5;
+}
+.banner_btn:hover{
+    border: 1px solid #422AD5;
+    background-color: white;
+    color: #422AD5;
+}

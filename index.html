@@ -23,21 +23,21 @@
 </head>
 <body>
     <header>
-           <div class="bg-[#F8F8F8]">
-            <nav class="flex justify-between w-11/12 mx-auto p-5 bg-[#F8F8F8]">
+           <div class="bg-[#F8F8F8]/50 fixed top-0 w-full shadow-md z-[1000] backdrop-blur-lg">
+            <nav class="flex justify-between w-11/12 mx-auto p-5 ">
                 <div class="nav-title flex items-center gap-2">
                     <h1 class="text-lg poppins">English</h1>
                     <img src="./assets/logo.png" alt="">
                     <h1 class="text-lg hind-siliguri">জানালা</h1>
                 </div>
-                <div class="nav-btn">
-                    <button class="btn border-[#422AD5] text-[#422AD5]"><i class="fa-solid fa-circle-question"></i><p>FAQ</p></button>
-                    <button class="btn border-[#422AD5] text-[#422AD5]"><i class="fa-solid fa-book-open"></i><p>Learn</p></button>
-                    <button class="btn border-[#422AD5] text-[#422AD5]"><i class="fa-solid fa-arrow-right-from-bracket"></i><p>Logout</p></button>
+                <div>
+                    <button class="btn nav_btn border-[#422AD5] text-[#422AD5]"><i class="fa-solid fa-circle-question"></i><p>FAQ</p></button>
+                    <button class="btn nav_btn border-[#422AD5] text-[#422AD5]"><i class="fa-solid fa-book-open"></i><p>Learn</p></button>
+                    <button class="btn nav_btn border-[#422AD5] text-[#422AD5]"><i class="fa-solid fa-arrow-right-from-bracket"></i><p>Logout</p></button>
                 </div>
                </nav>
            </div>
-           <section class="banner flex justify-between items-center w-11/12 mx-auto p-5">
+           <section class="mt-10 banner flex justify-between items-center w-11/12 mx-auto p-5">
                 <div class="bannerDesc w-2/5 space-y-6">
                     <h1 class="text-3xl font-bold poppins"><span class="text-[#00BCFF]">English</span> is Easy!!!</h1>
                     <p class="hind-siliguri text-lg">
@@ -45,14 +45,14 @@
                     </p>
                     <input class="border-gray-400 p-2 rounded-md" type="text" placeholder="Enter Your Name"> <br>
                     <input class="border-gray-400 p-2 rounded-md" type="password" placeholder="Enter Ypur PIN"> <br>
-                    <button class="btn w-[110px] bg-[#422AD5] text-white rounded-md">Get Start</button>
+                    <button class="btn banner_btn w-[110px] bg-[#422AD5] text-white rounded-md">Get Start</button>
                 </div>
                 <div class="bannerImg">
                     <img class="w-[600px] h-[600px]" src="./assets/hero-student.png" alt="">
                 </div>
            </section>
     </header>
-    <main>
+    <main class="mt-20">
         <section id="learningSec" class="w-11/12 mx-auto p-5 poppins flex flex-col items-center gap-6">
               <h1 class="text-3xl font-bold poppins"><span class="text-[#00BCFF]">Let's</span> Learn Vocabularies</h1>
               <div class="lesson_btn space-x-3">
@@ -104,6 +104,8 @@
         </section>
 
     </main>
+
+    <hr class="border-gray-200">
     <footer class="w-11/12 mx-auto p-5 poppins flex justify-between">
          <div class="footerDes flex flex-col gap-2">
             <div class="flex items-center gap-2">
@@ -111,11 +113,11 @@
                 <img src="./assets/logo.png" alt="">
                 <p class="text-lg hind-siliguri">জানালা</p>
             </div>
-            <p class="hind-siliguri">ইংরেজি শিখুন সহজে</p>
-            <p>Providing ED-Tech Applications since 2025</p>
+            <p class="hind-siliguri text-sm">ইংরেজি শিখুন সহজে</p>
+            <p class="text-sm">Providing ED-Tech Applications since 2025</p>
          </div>
-         <div>
-             <p class="text-[#18181B]">Follow us</p>
+         <div class="flex flex-col justify-end">
+             <p class="text-[#18181B] text-sm">Follow us</p>
              <div class="flex gap-2 mt-4">
                 <img src="./assets/fb-thumb.png" alt="">
                 <img src="./assets/instagram-thumb.png" alt="">
