@@ -169,7 +169,7 @@ const displayModal = (details) => {
     ).join(""); 
     modalInfo.innerHTML = `
         <h3 class="text-xl poppins font-bold">${details.word} (<i class="fa-solid fa-microphone-lines"></i> :${details.pronunciation})</h1>
-        <h4>Meaning</h2>
+        <h4 class="font-bold">Meaning</h2>
         <p>${details.meaning || "অর্থ পাওয়া যায়নি"}</p>
         <h3 class="mt-5 text-lg font-bold poppins">Example</h2>
         <p class="mb-4">${details.sentence}</p>
