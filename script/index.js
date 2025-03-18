@@ -16,7 +16,6 @@ document.getElementById("loginBtn").addEventListener("click", function() {
         Swal.fire({
             icon: "success",
             title: "Login Successful!",
-            text: "Welcome to the dashboard!",
             confirmButtonText: "OK"
         }).then(() => {
             document.getElementById("navbar").style.display = "block";
@@ -27,7 +26,7 @@ document.getElementById("loginBtn").addEventListener("click", function() {
         Swal.fire({
             icon: "error",
             title: "Incorrect Credentials!",
-            text: "Enter the correct username and password",
+            text: "Enter the correct password",
             confirmButtonText: "Try Again"
         });
     }
